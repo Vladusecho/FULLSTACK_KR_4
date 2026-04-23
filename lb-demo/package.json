@@ -1,0 +1,14 @@
+{
+  "name": "lb-demo",
+  "version": "1.0.0",
+  "description": "Load balancing demo with Nginx and HAProxy",
+  "type": "module",
+  "scripts": {
+    "start:server1": "node src/server1.js",
+    "start:server2": "node src/server2.js",
+    "start:all": "node src/server1.js & node src/server2.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
